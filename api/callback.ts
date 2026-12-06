@@ -8,9 +8,9 @@
 // window on another site.
 
 // The canonical host. Vercel 307-redirects the apex (jorgeherrera.me) to www,
-// so this popup ALWAYS ends up on www — and Sveltia only listens to messages
-// whose origin equals the origin of `base_url` in public/admin/config.yml.
-// Keep the two in sync or the handshake below is silently ignored.
+// so this popup always ends up on www — and Sveltia only accepts messages
+// whose origin equals `base_url` in public/admin/config.yml (enforced by
+// scripts/oauth.test.js).
 const SITE_ORIGIN = 'https://www.jorgeherrera.me';
 
 interface TokenResponse {
