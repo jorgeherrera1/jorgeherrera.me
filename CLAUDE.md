@@ -38,7 +38,9 @@ A static-first personal blog built with Astro 7 and styled with a Super Mario Br
   pattern) rather than relying on literal whitespace between elements.
 - **Fonts come from Astro's fonts API** (top-level `fonts` config, local provider):
   subsetted woff2 files in `src/assets/fonts/`, rendered by `<Font ... preload />` in
-  `BaseHead.astro`. There are no `@font-face` rules in CSS and no fonts in `public/`.
+  `BaseHead.astro`. Site CSS has no `@font-face` rules. `public/fonts/` holds only the
+  subsetted woff2 the Level Editor splash uses, because `/admin/` is static HTML
+  outside that pipeline — no `.ttf` files.
 - The Rust compiler errors on unclosed non-void HTML tags — close everything.
 
 ## Modern CSS & Tailwind v4 Guidelines
