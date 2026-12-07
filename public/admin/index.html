@@ -7,10 +7,11 @@
     <title>LEVEL EDITOR · Jorge Herrera</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <style>
-      /* Same subsetted pixel font the site ships in public/fonts */
+      /* /admin is static HTML, so it cannot use the hashed woff2 Astro emits.
+         Same subsetted file as src/assets/fonts/. */
       @font-face {
         font-family: 'Press Start 2P';
-        src: url('/fonts/PressStart2P-Regular.ttf') format('truetype');
+        src: url('/fonts/press-start-2p-latin-400.woff2') format('woff2');
         font-display: swap;
       }
 
